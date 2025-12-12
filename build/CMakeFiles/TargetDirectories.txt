@@ -1,0 +1,5 @@
+C:/Users/Sarma/cpu_scheduler/build/CMakeFiles/core.dir
+C:/Users/Sarma/cpu_scheduler/build/CMakeFiles/cpu_sim_cli.dir
+C:/Users/Sarma/cpu_scheduler/build/CMakeFiles/cpu_sim_gui.dir
+C:/Users/Sarma/cpu_scheduler/build/CMakeFiles/edit_cache.dir
+C:/Users/Sarma/cpu_scheduler/build/CMakeFiles/rebuild_cache.dir

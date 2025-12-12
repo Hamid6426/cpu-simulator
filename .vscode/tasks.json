@@ -1,0 +1,35 @@
+{
+  "label": "build cpu_gui",
+  "type": "shell",
+  "command": "C:/msys64/mingw64/bin/g++",
+  "args": [
+    "-g",
+    "${workspaceFolder}/src/gui/main.cpp",
+    "${workspaceFolder}/src/core/scheduler.cpp",
+    "${workspaceFolder}/external/imgui/imgui.cpp",
+    "${workspaceFolder}/external/imgui/imgui_draw.cpp",
+    "${workspaceFolder}/external/imgui/imgui_tables.cpp",
+    "${workspaceFolder}/external/imgui/imgui_widgets.cpp",
+    "-I${workspaceFolder}/external/imgui",
+    "-I/mingw64/include",
+    "-L/mingw64/lib",
+    "-lglfw3",
+    "-lopengl32",
+    "-lgdi32",
+    "-o",
+    "-I${workspaceFolder}/src/core",
+    "-I${workspaceFolder}/external/imgui",
+    "-I${workspaceFolder}/external/imgui/backends"
+  ],
+  "options": {
+    "shell": {
+      "executable": "C:/Windows/System32/cmd.exe",
+      "args": ["/c"]
+    }
+  },
+  "group": {
+    "kind": "build",
+    "isDefault": false
+  },
+  "problemMatcher": ["$gcc"]
+}
